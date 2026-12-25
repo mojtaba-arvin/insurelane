@@ -1,18 +1,49 @@
-# GitHub Repository Bootstrap
+# InsureLane
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Embedded microinsurance distribution for digital products and commerce journeys, coordinating contextual offers, product eligibility, quote workflows, and handoff to licensed insurers.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Digital marketplaces and online services may want to make relevant protection products available within the customer journey rather than sending users through a disconnected insurance-shopping process. This requires coordination between the digital platform, the insurance product, eligibility and quote information, consumer disclosures, and the licensed insurer or authorized distribution party.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+InsureLane is an exploratory product concept for coordinating contextual microinsurance offers and the handoff to licensed insurers within digital products and commerce journeys.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+## Product capabilities to explore
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+- **Contextual offers:** present relevant insurance or protection offers within an appropriate digital-product or commerce journey.
+- **Product eligibility:** coordinate eligibility information and the rules supplied or approved by the responsible licensed party.
+- **Quote workflows:** organize quote requests, responses, and their conditions.
+- **Consumer disclosures:** make insurer identity, coverage scope, limits, exclusions, price, and key terms understandable before a customer proceeds.
+- **Consent and handoff:** coordinate the customer's explicit choice and handoff to the licensed insurer or authorized intermediary.
+- **Distribution traceability:** preserve offer, eligibility, quote, disclosure, consent, and handoff context.
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+These are product discovery areas, not claims that distribution capability, regulatory authorization, conversion, or insurance outcomes have been validated.
+
+## Product boundaries still to validate
+
+InsureLane is not itself an insurer, underwriter, or risk carrier. It does not independently assume insurance risk or determine coverage. Eligibility, underwriting, pricing, policy issuance, and claims responsibilities must remain with the appropriately licensed insurer or authorized party according to the applicable jurisdiction and agreements.
+
+An offer or quote is not proof of coverage or a policy contract. The exact distribution role, target jurisdiction, insurer responsibilities, intermediary requirements, consumer-protection obligations, and product scope remain open for validation.
+
+The initial market may include digital marketplaces in Iran, but no jurisdiction-specific licensing or legal-compliance claim is made.
+
+## Product documentation
+
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+- [Project positioning](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No insurer partner, jurisdiction, regulatory pathway, data model, architecture, integration, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions and reusable baseline capabilities, not InsureLane product functionality.
 
 ## Why this exists
 
